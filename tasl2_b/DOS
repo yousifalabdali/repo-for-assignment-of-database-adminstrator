@@ -1,0 +1,2 @@
+sqlldr userid=system/ststem@xe control=C:\squh_load\patients.ctl log=C:\squh_load\patients.log
+sqlldr userid=system/ststem@xe control=C:\squh_load\appointments.ctl log=C:\squh_load\appointments.log
